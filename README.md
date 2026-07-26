@@ -78,12 +78,8 @@ java ScientificCalculator
 ---
 
 ## 📸 Screenshot
+<img width="1912" height="976" alt="Screenshot 2026-07-26 200035" src="https://github.com/user-attachments/assets/5ecc2ef1-3ef9-46fc-847a-d7d4c5bea307" />
 
-Add a screenshot of your calculator here.
-
-```
-screenshots/calculator.png
-```
 
 ```markdown
 ![Calculator Screenshot](screenshots/calculator.png)
